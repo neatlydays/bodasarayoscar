@@ -846,13 +846,18 @@ to   { transform: rotate(16deg); }
 /* ── Portada imagen ── */
 document.body.style.overflow = 'hidden';
 
-function openCover(){
-  function openCover() {
-  const music = document.getElementById('bg-music');
-  music.volume = 0.5;
-  music.play().catch(() => {});
+function openCover() {
   const cover = document.getElementById('church-cover');
-  if(cover.classList.contains('closing')) return;
+  if (cover.classList.contains('closing')) return;
+
+  try {
+    const music = document.getElementById('bg-music');
+    if (music) {
+      music.volume = 0.5;
+      music.play().catch(() => {});
+    }
+  } catch (e) {}
+
   cover.classList.add('closing');
   setTimeout(() => {
     cover.style.display = 'none';
