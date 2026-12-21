@@ -549,6 +549,19 @@ to   { transform: rotate(16deg); }
   }
 }
 
+/* Fecha sobre "Desliza" */
+.scroll-hint{width:max-content;max-width:94vw;gap:14px}
+.scroll-hint .hero-fecha{
+  font-family:'Jost',sans-serif;
+  font-size:clamp(1.15rem,4.6vw,1.7rem);
+  font-weight:400;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  color:rgba(255,252,246,.95);
+  text-shadow:0 1px 6px rgba(0,0,0,.8),0 2px 14px rgba(0,0,0,.6);
+  margin-bottom:6px;
+}
 </style>
 </head>
   <button id="music-toggle" onclick="const m=document.getElementById('bg-music'); m.paused?m.play():m.pause();"
@@ -587,11 +600,10 @@ to   { transform: rotate(16deg); }
 <section id="hero">
   <img class="hero-video-bg" src="PMARTINS 35.jpg" alt="">
   <div class="scroll-hint">
+    <div class="hero-fecha">17 · Julio · 2027</div>
     <span>Desliza</span>
     <div class="scroll-arrow"></div>
   </div>
-
-
 </section>
 
 
@@ -689,7 +701,7 @@ to   { transform: rotate(16deg); }
   <div class="section-inner">
     <p class="subtitle reveal-up">Confirmación</p>
     <h2 class="section-title reveal-up delay-1">¿Contamos contigo?</h2>
-    <p class="body-text reveal-up delay-2">Por favor, confirma tu asistencia antes del <strong>17 de enero de 2027</strong>. Necesitamos toda la información para organizarlo todo con cariño.</p>
+    <p class="body-text reveal-up delay-2">Por favor, confirma tu asistencia antes del <strong>17 de Marzo de 2027</strong>. Necesitamos toda la información para organizarlo todo con cariño.</p>
 
     <form class="rsvp-form" id="rsvp-form"
       data-action="https://docs.google.com/forms/d/e/1FAIpQLSfxZw5qcPexXDJhIBCANJr5sFP1sW906LIVl4F6Z3TKpDr1cg/formResponse"
@@ -713,24 +725,6 @@ to   { transform: rotate(16deg); }
           </div>
         </div>
       </div>
-      <div class="form-group reveal-up delay-3">
-        <label>¿Vienes con esa persona especial que quizás no conocemos aún?</label>
-        <div class="radio-group">
-          <div class="radio-option"><input type="radio" name="entry.133463304" id="ac-si" value="Si" onchange="toggleAcompanante(this)"><label for="ac-si">Sí 💑</label></div>
-          <div class="radio-option"><input type="radio" name="entry.133463304" id="ac-no" value="No" onchange="toggleAcompanante(this)"><label for="ac-no">No</label></div>
-        </div>
-      </div>
-      <div class="form-group" id="acompanante-nombre-row" style="display:none">
-        <label>¿Cuál es el nombre de tu acompañante?</label>
-        <input type="text" name="entry.749003247" placeholder="Nombre y apellido">
-      </div>
-      <div class="form-group" id="acompanante-plato-row" style="display:none">
-        <label>¿Qué desea de plato principal tu acompañante?</label>
-        <div class="radio-group">
-          <div class="radio-option"><input type="radio" name="entry.403023312" id="ap-carne" value="🥩 Carne"><label for="ap-carne">🥩 Carne</label></div>
-          <div class="radio-option"><input type="radio" name="entry.403023312" id="ap-pescado" value="🐟 Pescado"><label for="ap-pescado">🐟 Pescado</label></div>
-        </div>
-      </div>
 
       <p class="form-section-title reveal-up">Logística</p>
       <div class="form-group reveal-up delay-1">
@@ -741,14 +735,6 @@ to   { transform: rotate(16deg); }
     <option value="Ruta Antequera (Antequera>Banquete>Antequera)">Ruta Antequera (Antequera › Banquete › Antequera)</option>
     <option value="No, me apaño">No, me apaño</option>
   </select>
-      </div>
-  
-      <div class="form-group reveal-up delay-2">
-        <label>¿Necesitas alojamiento / hotel?</label>
-        <div class="radio-group">
-          <div class="radio-option"><input type="radio" name="entry.153138595" id="h-si" value="Sí, necesito"><label for="h-si">Sí, necesito</label></div>
-          <div class="radio-option"><input type="radio" name="entry.153138595" id="h-no" value="Ya tengo"><label for="h-no">Ya tengo</label></div>
-        </div>
       </div>
       <div class="form-group reveal-up delay-3">
         <label>¿Vendrás acompañado de niños?</label>
@@ -1024,7 +1010,24 @@ function copiarIBAN() {
     "«El amor es la aventura más bonita cuando se hace de la mano»",
     "«Hoy empieza para siempre, y queremos celebrarlo contigo»",
     "«Gracias por ser parte de nuestra historia»",
-    "«El mejor sitio del mundo es donde tú estás»"
+    "«El mejor sitio del mundo es donde tú estás»", 
+    "«Contigo, hasta lo más sencillo se convierte en un plan perfecto.»",
+    "«Nos elegimos cada día, y hoy queremos celebrarlo con vosotros.»",
+    "«Lo mejor de este camino ha sido recorrerlo juntos.»",
+    "«Si hay un sitio al que siempre queremos volver, es a tu lado.»",
+    "«No hay prisa cuando se va de la mano.»",
+    "«Un sí quiero, una fiesta y todos los que más queremos. ¿Qué más se puede pedir?»",
+    "«Gracias por ser la mejor parte de nuestra historia.»",
+    "«Quien encuentra a su persona favorita ya ha ganado.»",
+    "«Cada risa compartida nos ha traído hasta aquí.",
+    "«Lo nuestro empezó como una casualidad y se quedó como un para siempre.»",
+    "«Casa es donde estás tú, y hoy os queremos en la nuestra.»",
+    "«El amor no se explica, se celebra. Y nosotros lo celebramos con vosotros.»",
+    "«Brindemos por lo vivido, por lo que viene y por quienes nos acompañan.»",
+    "«Cuando todo se pone en su sitio, lo único que falta es una buena fiesta.»",
+    "«Nada es mejor que compartir el día más especial con la gente que más queremos.»",
+    "«Hoy decimos sí a una vida llena de amor.»",
+    "«Vamos a bailar, a reír y a recordar este día para siempre.»"
   ];
 
   function cambiarFraseMensaje() {
@@ -1038,4 +1041,3 @@ function copiarIBAN() {
 </script>
 </body>
 </html>
-
